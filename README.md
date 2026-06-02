@@ -1,21 +1,43 @@
-<<<<<<< HEAD
-# cadastro_produtos
+# Cadastro de Produtos Flutter
 
-A new Flutter project.
+## Descrição
 
-## Getting Started
+Aplicativo desenvolvido em Flutter para cadastro e visualização de produtos.
 
-This project is a starting point for a Flutter application.
+O sistema permite:
 
-A few resources to get you started if this is your first Flutter project:
+* Inserir produtos
+* Visualizar produtos cadastrados
+* Armazenar dados localmente
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tecnologias Utilizadas
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# cadastro-produtos-flutter
->>>>>>> 772cf2fc03cbf5982e2cf1afd0bb0a6b3785f654
+* Flutter
+* Dart
+* SharedPreferences
+
+## Funcionalidades
+
+### Cadastro de Produtos
+
+O usuário pode informar:
+
+* Nome do produto
+* Preço do produto
+
+Ao clicar em "Salvar", o produto é armazenado localmente.
+
+### Listagem de Produtos
+
+Os produtos cadastrados são exibidos em uma lista na tela principal.
+
+## Estrutura do Projeto
+
+* `main.dart` - Inicialização do aplicativo
+* `home_screen.dart` - Tela principal
+* `produto.dart` - Modelo de produto
+* `database_helper.dart` - Gerenciamento dos dados locais
+
+## Autor
+
+Gustavo Luna
